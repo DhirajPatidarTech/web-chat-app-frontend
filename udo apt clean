@@ -1,0 +1,11 @@
+Aug 21 13:53:32 dev-backend NetworkManager[628]: <info>  [1755764612.8179] dhcp4 (wlp1s0): state changed new lease, address=192.168.168.99
+Aug 21 13:55:36 dev-backend google-chrome.desktop[14521]: Fontconfig error: Cannot load default config file: No such file: (null)
+Aug 21 13:55:42 dev-backend dbus-daemon[1797]: [session uid=1000 pid=1797] Activating service name='org.gnome.ControlCenter.SearchProvider' requested by ':1.42' (uid=1000 pid=2090 comm="/usr/bin/gnome-shell " label="unconfined")
+Aug 21 13:55:42 dev-backend dbus-daemon[1797]: [session uid=1000 pid=1797] Activating service name='org.gnome.Nautilus' requested by ':1.42' (uid=1000 pid=2090 comm="/usr/bin/gnome-shell " label="unconfined")
+Aug 21 13:55:42 dev-backend dbus-daemon[1797]: [session uid=1000 pid=1797] Activating service name='org.gnome.Calculator.SearchProvider' requested by ':1.42' (uid=1000 pid=2090 comm="/usr/bin/gnome-shell " label="unconfined")
+Aug 21 13:55:42 dev-backend dbus-daemon[1797]: [session uid=1000 pid=1797] Activating service name='org.gnome.Characters.BackgroundService' requested by ':1.42' (uid=1000 pid=2090 comm="/usr/bin/gnome-shell " label="unconfined")
+Aug 21 13:55:42 dev-backend dbus-daemon[1797]: [session uid=1000 pid=1797] Successfully activated service 'org.gnome.ControlCenter.SearchProvider'
+Aug 21 13:55:43 dev-backend dbus-daemon[1797]: [session uid=1000 pid=1797] Successfully activated service 'org.gnome.Characters.BackgroundService'
+Aug 21 13:55:43 dev-backend dbus-daemon[1797]: [session uid=1000 pid=1797] Successfully activated service 'org.gnome.Calculator.SearchProvider'
+Aug 21 13:55:43 dev-backend dbus-daemon[1797]: [session uid=1000 pid=1797] Successfully activated service 'org.gnome.Nautilus'
+Aug 21 13:55:43 dev-backend nautilus[192311]: [0;1;39m[0;1;31m[0;1;39mConnecting to org.freedesktop.Tracker3.Miner.Files[0m
