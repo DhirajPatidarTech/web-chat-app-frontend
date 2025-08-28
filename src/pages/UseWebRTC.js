@@ -18,7 +18,8 @@ export default function useWebRTC(roomId) {
       localStorage.setItem("userId", myUserId);
     }
 
-    const socket = io("http://192.168.168.99:5000", { transports: ["websocket"] });
+    // const socket = io("http://192.168.168.99:5000", { transports: ["websocket"] });
+     const socket = io(process.env.REACT_APP_BACKENDHOST, { transports: ["websocket"] });
     socketRef.current = socket;
 
     socket.on("connect", () => console.log("Socket connected:", socket.id));
